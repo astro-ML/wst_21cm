@@ -1,0 +1,4 @@
+numpy
+scipy<1.17  # kymatio 0.3.0 breaks with SciPy 1.17
+matplotlib
+kymatio
