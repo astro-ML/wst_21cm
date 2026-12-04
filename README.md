@@ -1,7 +1,7 @@
 # wst_21cm
 
 Wavelet scattering transform (WST) coefficients and the Fréchet Scattering Distance (FSD) for 2D 21cm slices.
-Extracted from [astro-ML/21cmDiffusion2](https://github.com/astro-ML/21cmDiffusion2).
+Extracted from [astro-ML/21cmDiffusion2](https://github.com/astro-ML/21cmDiffusion2). For now, until publication of the accompanying paper, please cite this code repository https://github.com/astro-ML/wst_21cm when making use of the code. 
 
 ## Install
 
